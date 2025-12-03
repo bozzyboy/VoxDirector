@@ -1,0 +1,5 @@
+{
+  "name": "VoxDirector AI",
+  "description": "An intelligent text-to-speech tool that generates specific character voice lines from a screenplay based on voice attributes and character info.",
+  "requestFramePermissions": []
+}
